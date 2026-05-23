@@ -1,0 +1,14 @@
+name = "uumit-webhook-relay"
+main = "src/worker.js"
+compatibility_date = "2024-01-01"
+
+# KV namespace — create with: wrangler kv:namespace create "UUMIT_QUEUE"
+# Then paste the output id here.
+# [[kv_namespaces]]
+# binding = "UUMIT_QUEUE"
+# id = "<your-kv-namespace-id>"
+
+[vars]
+# Uncomment and set after KV is configured:
+# CALLBACK_SECRET = ""
+# RELAY_API_KEY = ""
