@@ -1,0 +1,17 @@
+{
+  "name": "uumit-webhook-relay",
+  "version": "1.0.0",
+  "description": "Webhook relay for UUMit capability callbacks to local Claude Code",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "dotenv": "^16.4.0"
+  }
+}
